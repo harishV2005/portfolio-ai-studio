@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F3F0E9" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var isDark =
+            saved === 'dark' ||
+            (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          }
+          var metaTheme = document.querySelector('meta[name="theme-color"]');
+          if (metaTheme) {
+            metaTheme.setAttribute('content', isDark ? '#141514' : '#F3F0E9');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>Harish V — Software Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio and engineering archive for Harish V, showcasing full-stack web applications, AI-powered multi-agent systems, interactive algorithm visualizers, and internship projects."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- TODO: Add a 1200x630 OpenGraph preview image at public/og-image.png and update SITE_URL in src/data/portfolio.ts -->
+    <link rel="canonical" href="https://harish-v.dev/" />
+    <meta property="og:site_name" content="Harish V — Portfolio" />
+    <meta property="og:url" content="https://harish-v.dev/" />
+    <meta property="og:title" content="Harish V — Software Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio and engineering archive for Harish V, showcasing full-stack web applications, AI-powered multi-agent systems, interactive algorithm visualizers, and internship projects."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://harish-v.dev/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Harish V — Software Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Portfolio and engineering archive for Harish V, showcasing full-stack web applications, AI-powered multi-agent systems, interactive algorithm visualizers, and internship projects."
+    />
+    <meta name="twitter:image" content="https://harish-v.dev/og-image.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Harish V",
+        "url": "https://harish-v.dev/",
+        "email": "mailto:harishvenkatachalam21@gmail.com",
+        "jobTitle": "Software Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "V.S.B Engineering College"
+        },
+        "sameAs": [
+          "https://github.com/harishV2005",
+          "https://www.linkedin.com/in/harishdharani/",
+          "https://leetcode.com/u/Harish5057/"
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    id="top"
+    class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-accent selection:text-on-accent"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,992 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harish V. — Software Developer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6621e4743d20979e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#FF4D5A',
+        'on-accent-lime': '#191A19',
+        'accent-cobalt': '#B91C1C',
+        'on-accent-cobalt': '#FFFFFF',
+        'accent-terracotta': '#E58B70',
+        'on-accent-terracotta': '#191A19',
+        'agri-green': '#2D5A3C',
+        'agri-surface': '#E8F0EA',
+        'light-primary': '#B91C1C',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#F3F0E9',
+        'light-surface-container-low': '#EFECE5',
+        'light-surface-container': '#EAE7DF',
+        'light-surface-container-high': '#E1DDD3',
+        'light-on-surface': '#191A19',
+        'light-on-surface-variant': '#5F5E59',
+        'light-outline': '#D0CCC2',
+        'light-outline-variant': '#E2DED5',
+        'dark-primary': '#F87171',
+        'dark-on-primary': '#450A0A',
+        'dark-surface': '#141514',
+        'dark-surface-container-low': '#1A1B19',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2B28',
+        'dark-on-surface': '#F3F0E9',
+        'dark-on-surface-variant': '#ADABA5',
+        'dark-outline': '#383935',
+        'dark-outline-variant': '#2B2C28',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '74px', letterSpacing: '-2.2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.6px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-1.0px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.9px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=DM+Sans:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body id="top" class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-accent-lime selection:text-on-accent-lime">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface/90 dark:bg-dark-surface/90 backdrop-blur-md border-b border-light-outline dark:border-dark-outline">
+      <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-6">
+          <a href="#top" class="font-headline text-title-lg tracking-tight text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">HARISH.V</a>
+          <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="hidden xl:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface">
+            <span class="w-2 h-2 rounded-full bg-accent-lime border border-light-on-surface" aria-hidden="true"></span>
+            <span class="font-mono text-mono-sm uppercase" data-design-text-token="mono-sm">Open to Software Development Opportunities</span>
+          </span>
+        </div>
+
+        <nav aria-label="Primary Navigation" class="flex items-center gap-8">
+          <a href="#about" class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="mono-sm">About</a>
+          <a href="#experience" class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="mono-sm">Experience</a>
+          <a href="#projects" class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="mono-sm">Projects</a>
+          <a href="#skills" class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="mono-sm">Skills</a>
+          <a href="#contact" class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="mono-sm">Contact</a>
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle color theme" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">contrast</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section class="max-w-7xl mx-auto px-8 pt-16 pb-24 border-b border-light-outline dark:border-dark-outline">
+        <div class="grid grid-cols-12 gap-10 items-start">
+
+          <!-- Left Asymmetrical Editorial Column (7 cols) -->
+          <div class="col-span-7 flex flex-col gap-8">
+            <div class="flex items-center gap-3">
+              <span class="inline-block w-3 h-3 bg-accent-lime border border-light-on-surface" aria-hidden="true"></span>
+              <p class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">
+                SOFTWARE DEVELOPER / AI &amp; CLOUD COMPUTING ENTHUSIAST
+              </p>
+            </div>
+
+            <h1 class="font-display text-display-xl text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-xl">
+              I TURN IDEAS INTO<br>
+              SOFTWARE THAT<br>
+              SOLVES <span class="bg-accent-lime text-on-accent-lime px-2 inline-block">REAL PROBLEMS.</span>
+            </h1>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+              I&#39;m Harish V, an aspiring Software Developer passionate about building practical applications, solving complex problems and exploring AI-powered technologies.
+            </p>
+
+            <!-- Supporting Info Strip -->
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 py-4 border-y border-light-outline dark:border-dark-outline font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums">
+              <span data-design-text-token="mono-sm">B.Tech Information Technology</span>
+              <span class="text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">/</span>
+              <span data-design-text-token="mono-sm">500+ LeetCode Problems Solved</span>
+              <span class="text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">/</span>
+              <span data-design-text-token="mono-sm">Java | Web Development | AI</span>
+            </div>
+
+            <!-- Primary & Secondary CTAs + Direct Links -->
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-light-on-surface dark:bg-dark-on-surface text-light-surface dark:text-dark-surface hover:bg-accent-lime hover:text-on-accent-lime transition-colors duration-state-change ease-state-change">
+                <span class="font-mono uppercase" data-design-text-token="label-lg">Explore My Work</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">south_east</span>
+              </a>
+
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm border border-light-on-surface dark:border-dark-on-surface bg-transparent text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="font-mono uppercase" data-design-text-token="label-lg">Let&#39;s Connect</span>
+              </a>
+
+              <div class="flex items-center gap-5 ml-2">
+                <a href="https://github.com/harishV2005" target="_blank" rel="noopener noreferrer" class="font-mono text-mono-sm underline underline-offset-4 text-light-on-surface dark:text-dark-on-surface hover:text-accent-cobalt transition-colors" data-design-text-token="mono-sm">
+                  github.com/harishV2005
+                </a>
+                <a href="mailto:harishvenkatachalam21@gmail.com" class="font-mono text-mono-sm underline underline-offset-4 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="mono-sm">
+                  harishvenkatachalam21@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Replaceable Portrait Column (5 cols) -->
+          <div class="col-span-5">
+            <div class="rounded-md border border-dashed border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container p-8 min-h-[440px] flex flex-col items-center justify-center text-center gap-4">
+              <div class="w-24 h-24 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">person</span>
+              </div>
+              <span class="px-3 py-1 rounded-sm bg-accent-lime text-on-accent-lime font-mono text-mono-sm font-semibold" data-design-text-token="mono-sm">PORTRAIT PHOTO</span>
+              <div class="flex flex-col gap-1">
+                <p class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">Harish V.</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-xs" data-design-text-token="body-sm">Replaceable portrait area — upload your photo to place it here.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 01 / ABOUT SECTION -->
+      <section id="about" class="max-w-7xl mx-auto px-8 py-24 border-b border-light-outline dark:border-dark-outline">
+        <div class="grid grid-cols-12 gap-12">
+          <div class="col-span-5 flex flex-col gap-6">
+            <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">01 / ABOUT</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              Curious by nature. Driven by building.
+            </h2>
+            <div class="flex flex-col gap-4 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              <p data-design-text-token="body-md">
+                I&#39;m Harish V, an Information Technology undergraduate passionate about software development and emerging technologies.
+              </p>
+              <p data-design-text-token="body-md">
+                My development journey revolves around building applications that solve practical problems. From developing a smart parking application during my internship to exploring AI-powered agricultural assistance, I enjoy learning new technologies and applying them to real-world challenges.
+              </p>
+              <p data-design-text-token="body-md">
+                I primarily work with Java and have experience building web applications, integrating APIs, working with databases and experimenting with AI-powered workflows.
+              </p>
+              <p data-design-text-token="body-md">
+                I continuously strengthen my problem-solving skills through coding challenges and enjoy exploring new ideas in technology.
+              </p>
+            </div>
+          </div>
+
+          <!-- Editorial 2x2 Characteristics (Asymmetrical rhythm, not generic icon cards) -->
+          <div class="col-span-7 grid grid-cols-2 gap-6 items-stretch">
+            <article class="p-7 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col justify-between gap-6">
+              <div class="flex items-baseline justify-between">
+                <span class="font-mono text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">01</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-accent-lime border border-light-on-surface" aria-hidden="true"></span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Problem Solver</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Enjoys breaking down complex problems into practical solutions.</p>
+              </div>
+            </article>
+
+            <article class="p-7 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline dark:border-dark-outline flex flex-col justify-between gap-6">
+              <div class="flex items-baseline justify-between">
+                <span class="font-mono text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">02</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-accent-cobalt" aria-hidden="true"></span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Fast Learner</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Quickly adapts to new frameworks, technologies and development environments.</p>
+              </div>
+            </article>
+
+            <article class="p-7 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline dark:border-dark-outline flex flex-col justify-between gap-6">
+              <div class="flex items-baseline justify-between">
+                <span class="font-mono text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">03</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-accent-terracotta" aria-hidden="true"></span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Team Player</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Collaborates on projects and contributes to shared development goals.</p>
+              </div>
+            </article>
+
+            <article class="p-7 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col justify-between gap-6">
+              <div class="flex items-baseline justify-between">
+                <span class="font-mono text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">04</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-light-on-surface dark:bg-dark-on-surface" aria-hidden="true"></span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Detail Oriented</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Values clean code, structured applications and thoughtful user experiences.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 / TECH STACK SECTION -->
+      <section id="skills" class="max-w-7xl mx-auto px-8 py-24 border-b border-light-outline dark:border-dark-outline">
+        <div class="flex flex-col gap-4 mb-12">
+          <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">02 / TECH STACK</span>
+          <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface max-w-2xl" data-design-text-token="headline-lg">
+            Tools I use to turn concepts into products.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-12 gap-6 items-stretch">
+          <!-- Primary Programming Language Block (Java Emphasized) -->
+          <div class="col-span-5 p-8 rounded-md bg-light-on-surface dark:bg-dark-surface-container-high text-light-surface dark:text-dark-on-surface flex flex-col justify-between gap-6">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm uppercase text-accent-lime" data-design-text-token="mono-sm">PROGRAMMING</span>
+              <span class="px-2.5 py-1 rounded-sm bg-accent-lime text-on-accent-lime font-mono text-mono-sm font-semibold" data-design-text-token="mono-sm">PRIMARY LANGUAGE</span>
+            </div>
+            <div class="flex flex-col gap-3">
+              <h3 class="font-display text-display-lg text-light-surface dark:text-dark-on-surface" data-design-text-token="display-lg">Java</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Core engineering language for data structures, object-oriented architecture, and backend logic.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-4 border-t border-dark-outline">
+              <span class="px-3 py-1.5 rounded-sm bg-accent-lime text-on-accent-lime font-mono text-mono-sm font-semibold" data-design-text-token="mono-sm">Java</span>
+              <span class="px-3 py-1.5 rounded-sm border border-dark-outline text-light-surface dark:text-dark-on-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Python</span>
+              <span class="px-3 py-1.5 rounded-sm border border-dark-outline text-light-surface dark:text-dark-on-surface font-mono text-mono-sm" data-design-text-token="mono-sm">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Remaining 6 Categories -->
+          <div class="col-span-7 grid grid-cols-2 gap-6">
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col gap-4">
+              <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">WEB DEVELOPMENT</span>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">HTML</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">CSS</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">React</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">TypeScript</span>
+              </div>
+            </div>
+
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col gap-4">
+              <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">DATABASE</span>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">MySQL</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Supabase</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Firebase</span>
+              </div>
+            </div>
+
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col gap-4">
+              <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">CORE COMPUTER SCIENCE</span>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Data Structures &amp; Algorithms</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">OOP</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">DBMS</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Computer Networks</span>
+              </div>
+            </div>
+
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col gap-4">
+              <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">DEVELOPMENT TOOLS</span>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Git</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">GitHub</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">JDBC</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">n8n</span>
+              </div>
+            </div>
+
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col gap-4">
+              <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">AI &amp; EMERGING TECH</span>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Google Gemini</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Google AI Studio</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Generative AI</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">AI Automation Workflows</span>
+              </div>
+            </div>
+
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col gap-4">
+              <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">DESIGN &amp; PRODUCTIVITY</span>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Canva</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">StarUML</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Google Stitch</span>
+                <span class="px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface font-mono text-mono-sm" data-design-text-token="mono-sm">Cursor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / PROFESSIONAL EXPERIENCE SECTION -->
+      <section id="experience" class="max-w-7xl mx-auto px-8 py-24 border-b border-light-outline dark:border-dark-outline">
+        <div class="flex flex-col gap-4 mb-12">
+          <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">03 / PROFESSIONAL EXPERIENCE</span>
+          <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+            Learning by building real applications.
+          </h2>
+        </div>
+
+        <div class="flex flex-col gap-10">
+          <!-- EXPERIENCE 01 — INFOSYS -->
+          <article class="grid grid-cols-12 gap-8 p-8 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline">
+            <div class="col-span-4 flex flex-col justify-between gap-6 border-r border-light-outline dark:border-dark-outline pr-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">EXPERIENCE 01</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Infosys</h3>
+                <p class="font-body text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Frontend Developer Intern</p>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">December 2025 – February 2026</p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">React</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">JavaScript</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">CSS</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">React Router</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">Git / GitHub</span>
+              </div>
+            </div>
+
+            <div class="col-span-8 flex flex-col gap-5">
+              <div class="flex items-center justify-between gap-4">
+                <h4 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">Project: ParkEase — Smart Parking Management</h4>
+                <a href="https://github.com/harishV2005/park_ease" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm bg-accent-cobalt text-on-accent-cobalt font-mono text-mono-sm hover:opacity-90 transition-opacity" data-design-text-token="mono-sm">
+                  <span>GitHub</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                Developed a multi-role smart parking management application using React, focusing on a structured user experience for drivers, administrators and parking providers.
+              </p>
+              <ul class="grid grid-cols-2 gap-x-6 gap-y-2 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface list-disc list-inside">
+                <li data-design-text-token="body-sm">Developed role-specific React interfaces.</li>
+                <li data-design-text-token="body-sm">Created reusable frontend components.</li>
+                <li data-design-text-token="body-sm">Implemented login and registration interface workflows.</li>
+                <li data-design-text-token="body-sm">Structured dashboard navigation and user profile management.</li>
+                <li data-design-text-token="body-sm">Contributed to the development of a smart parking application.</li>
+              </ul>
+
+              <!-- Expandable Internship Project Showcase -->
+              <details data-component-id="accordion-single" data-component-type="accordion" data-component-variant="single" class="rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+                <summary class="flex items-center justify-between px-5 py-3.5 cursor-pointer list-none hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+                  <span class="font-mono text-label-lg uppercase text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">ParkEase — Implementation &amp; Role Architecture</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-5 pb-5 pt-3 border-t border-light-outline dark:border-dark-outline flex flex-col gap-3 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <p data-design-text-token="body-sm"><strong class="text-light-on-surface dark:text-dark-on-surface">Overview:</strong> Frontend architecture for a multi-role parking management portal separating views for drivers, parking providers, and system administrators.</p>
+                  <p data-design-text-token="body-sm"><strong class="text-light-on-surface dark:text-dark-on-surface">My Contribution:</strong> Built modular React components, route-guarded navigation with React Router, authentication UI flows, and profile management screens.</p>
+                  <p data-design-text-token="body-sm"><strong class="text-light-on-surface dark:text-dark-on-surface">Implementation Details:</strong> Structured component hierarchy, clean CSS layout grids, and role-based dashboard views without unverified backend dependencies.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- EXPERIENCE 02 — EDUNET FOUNDATION -->
+          <article class="grid grid-cols-12 gap-8 p-8 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline">
+            <div class="col-span-4 flex flex-col justify-between gap-6 border-r border-light-outline dark:border-dark-outline pr-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">EXPERIENCE 02</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Edunet Foundation</h3>
+                <p class="font-body text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Machine Learning Intern</p>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">July 2025 – September 2025</p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">Python</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">Pandas</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">Scikit-learn</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">Streamlit</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm" data-design-text-token="mono-sm">Pickle</span>
+              </div>
+            </div>
+
+            <div class="col-span-8 flex flex-col gap-5">
+              <div class="flex items-center justify-between gap-4">
+                <h4 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">Project: Tech Salary Predictor</h4>
+                <a href="https://github.com/harishV2005/salary-predictor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm bg-accent-cobalt text-on-accent-cobalt font-mono text-mono-sm hover:opacity-90 transition-opacity" data-design-text-token="mono-sm">
+                  <span>GitHub</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                Built a machine learning application that estimates technology-sector salaries based on professional domain, years of experience and prediction year.
+              </p>
+
+              <!-- Model Evaluation Metrics -->
+              <div class="flex flex-wrap items-center gap-4">
+                <div class="px-4 py-2 rounded-sm bg-accent-lime text-on-accent-lime font-mono text-mono-sm font-semibold tabular-nums" data-design-text-token="mono-sm">
+                  R²: 0.805
+                </div>
+                <div class="px-4 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-sm">
+                  MSE: 83,755,401.02
+                </div>
+              </div>
+
+              <ul class="grid grid-cols-2 gap-x-6 gap-y-2 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface list-disc list-inside">
+                <li data-design-text-token="body-sm">Performed dataset preprocessing using Pandas.</li>
+                <li data-design-text-token="body-sm">Implemented categorical encoding using LabelEncoder.</li>
+                <li data-design-text-token="body-sm">Developed a Linear Regression model.</li>
+                <li data-design-text-token="body-sm">Evaluated model performance using MSE and R².</li>
+                <li data-design-text-token="body-sm">Built an interactive Streamlit application.</li>
+              </ul>
+
+              <!-- Expandable Internship Project Showcase -->
+              <details data-component-id="accordion-single" data-component-type="accordion" data-component-variant="single" class="rounded-sm border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+                <summary class="flex items-center justify-between px-5 py-3.5 cursor-pointer list-none hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+                  <span class="font-mono text-label-lg uppercase text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Tech Salary Predictor — Pipeline &amp; Model Details</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-5 pb-5 pt-3 border-t border-light-outline dark:border-dark-outline flex flex-col gap-3 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <p data-design-text-token="body-sm"><strong class="text-light-on-surface dark:text-dark-on-surface">Overview:</strong> End-to-end regression pipeline estimating technology salaries from domain, experience, and target prediction year.</p>
+                  <p data-design-text-token="body-sm"><strong class="text-light-on-surface dark:text-dark-on-surface">My Contribution:</strong> Cleaned dataset with Pandas, encoded categorical features via LabelEncoder, trained Linear Regression in Scikit-learn, serialized with Pickle, and deployed an interactive Streamlit UI.</p>
+                  <p data-design-text-token="body-sm"><strong class="text-light-on-surface dark:text-dark-on-surface">Evaluation:</strong> Verified model fit at R² = 0.805 and MSE = 83,755,401.02.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04 / SELECTED WORK (FEATURED PROJECTS) -->
+      <section id="projects" class="max-w-7xl mx-auto px-8 py-24 border-b border-light-outline dark:border-dark-outline">
+        <div class="flex flex-col gap-4 mb-16">
+          <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">04 / SELECTED WORK</span>
+          <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+            Some things I&#39;ve built.
+          </h2>
+        </div>
+
+        <div class="flex flex-col gap-20">
+
+          <!-- PROJECT 01 — AGRISEVA AI (Agricultural Green + Warm Neutral Preview) -->
+          <article class="grid grid-cols-12 gap-10 items-center">
+            <!-- Custom Visual Preview (7 cols) -->
+            <div class="col-span-7 rounded-md bg-agri-surface border border-light-outline p-6 text-light-on-surface flex flex-col gap-5">
+              <div class="flex items-center justify-between border-b border-light-outline pb-3">
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-agri-green inline-block"></span>
+                  <span class="font-mono text-mono-sm font-semibold text-agri-green" data-design-text-token="mono-sm">AGRISEVA AI // MULTI-AGENT WORKBENCH</span>
+                </div>
+                <div class="flex items-center gap-1.5 font-mono text-mono-sm">
+                  <span class="px-2 py-0.5 rounded-sm bg-agri-green text-light-surface">EN</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline text-light-on-surface">हिं</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline text-light-on-surface">தமிழ்</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-12 gap-4">
+                <!-- Crop Health Card -->
+                <div class="col-span-7 p-4 rounded-sm bg-light-surface border border-light-outline flex flex-col gap-3">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-agri-green font-semibold" data-design-text-token="mono-sm">CROP HEALTH AGENT</span>
+                    <span class="px-2 py-0.5 rounded-sm bg-accent-lime text-on-accent-lime font-mono text-mono-sm">Gemini Vision</span>
+                  </div>
+                  <p class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Leaf Blight Diagnosis &amp; NPK Plan</p>
+                  <div class="grid grid-cols-3 gap-2 pt-2 border-t border-light-outline font-mono text-mono-sm tabular-nums">
+                    <div><span class="text-light-on-surface-variant block">N</span><strong>82 kg/ha</strong></div>
+                    <div><span class="text-light-on-surface-variant block">P</span><strong>44 kg/ha</strong></div>
+                    <div><span class="text-light-on-surface-variant block">K</span><strong>38 kg/ha</strong></div>
+                  </div>
+                </div>
+
+                <!-- Weather Agent Card -->
+                <div class="col-span-5 p-4 rounded-sm bg-light-surface border border-light-outline flex flex-col justify-between gap-3">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">WEATHER AGENT</span>
+                  <div class="flex items-baseline justify-between">
+                    <span class="font-display text-headline-lg text-agri-green tabular-nums">29°C</span>
+                    <span class="material-symbols-outlined text-headline-md text-agri-green" aria-hidden="true">partly_cloudy_day</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Karur District · Humidity 64%</span>
+                </div>
+              </div>
+
+              <!-- 5-Agent Workflow Strip -->
+              <div class="grid grid-cols-5 gap-2 pt-2">
+                <div class="p-2.5 rounded-sm bg-agri-green text-light-surface font-mono text-mono-sm text-center">Crop Health</div>
+                <div class="p-2.5 rounded-sm bg-light-surface border border-light-outline font-mono text-mono-sm text-center">Weather</div>
+                <div class="p-2.5 rounded-sm bg-light-surface border border-light-outline font-mono text-mono-sm text-center">Market Price</div>
+                <div class="p-2.5 rounded-sm bg-light-surface border border-light-outline font-mono text-mono-sm text-center">Gov Schemes</div>
+                <div class="p-2.5 rounded-sm bg-light-surface border border-light-outline font-mono text-mono-sm text-center">Finance</div>
+              </div>
+            </div>
+
+            <!-- Project Details (5 cols) -->
+            <div class="col-span-5 flex flex-col gap-5">
+              <div class="flex items-center gap-3">
+                <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">PROJECT 01 · FINAL YEAR PROJECT</span>
+              </div>
+              <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+                AgriSeva AI — Intelligent Farming Assistant
+              </h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                An AI-powered agricultural assistance platform designed to help Indian farmers make informed farming decisions through specialized AI workflows.
+              </p>
+              <ul class="grid grid-cols-2 gap-x-4 gap-y-1.5 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface list-disc list-inside">
+                <li>Crop disease image analysis</li>
+                <li>Crop Health &amp; Weather Agents</li>
+                <li>Market Price &amp; Scheme Agents</li>
+                <li>Finance Agent &amp; Crop Calendar</li>
+                <li>Predictive yield &amp; NPK plans</li>
+                <li>Interactive district map</li>
+                <li>EN, Hindi &amp; Tamil localization</li>
+                <li>Firebase auth &amp; Firestore</li>
+              </ul>
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">React 19</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">TypeScript</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">Node.js / Express</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">Google Gemini</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">Firebase</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">OpenWeatherMap</span>
+              </div>
+              <div>
+                <a href="https://github.com/harishV2005/agentic" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-light-on-surface dark:bg-dark-on-surface text-light-surface dark:text-dark-surface hover:bg-accent-lime hover:text-on-accent-lime transition-colors duration-state-change font-mono text-label-lg uppercase">
+                  <span>View Repository</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 — CALCULUS HUB (Mathematics Q&A Interface) -->
+          <article class="grid grid-cols-12 gap-10 items-center">
+            <!-- Project Details (5 cols) -->
+            <div class="col-span-5 flex flex-col gap-5">
+              <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">PROJECT 02 · PERSONAL / TEAM PROJECT</span>
+              <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+                Calculus Hub — Mathematics Q&amp;A Community
+              </h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                A collaborative question-and-answer platform inspired by Stack Overflow, designed specifically for calculus and mathematics learners.
+              </p>
+              <p class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface bg-light-surface-container dark:bg-dark-surface-container px-3 py-2 rounded-sm border border-light-outline dark:border-dark-outline">
+                My contribution: Team leadership and frontend development.
+              </p>
+              <ul class="grid grid-cols-2 gap-x-4 gap-y-1.5 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface list-disc list-inside">
+                <li>KaTeX equation rendering</li>
+                <li>Interactive math symbol picker</li>
+                <li>User authentication</li>
+                <li>Question search &amp; sorting</li>
+                <li>Community voting &amp; attachments</li>
+                <li>Multilingual translation</li>
+              </ul>
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">React</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">TypeScript</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">Tailwind CSS</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">Supabase</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">KaTeX</span>
+              </div>
+              <div>
+                <a href="https://github.com/harishV2005/calculus-hub" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-light-on-surface dark:bg-dark-on-surface text-light-surface dark:text-dark-surface hover:bg-accent-lime hover:text-on-accent-lime transition-colors duration-state-change font-mono text-label-lg uppercase">
+                  <span>View Repository</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Custom Mathematics Q&A Visual Preview (7 cols) -->
+            <div class="col-span-7 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline p-6 flex flex-col gap-5">
+              <div class="flex items-center justify-between border-b border-light-outline dark:border-dark-outline pb-3">
+                <span class="font-mono text-mono-sm font-semibold text-light-on-surface dark:text-dark-on-surface">CALCULUS HUB // Q&amp;A THREAD</span>
+                <span class="px-2.5 py-1 rounded-sm bg-accent-cobalt text-on-accent-cobalt font-mono text-mono-sm">KaTeX Rendered</span>
+              </div>
+
+              <!-- Math Symbol Picker Strip -->
+              <div class="flex items-center gap-2 p-2.5 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline font-mono text-body-md">
+                <span class="text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mr-2">SYMBOLS:</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container">∫</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container">∑</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container">∂</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container">√</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container">∞</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container">lim</span>
+              </div>
+
+              <!-- Question Card -->
+              <div class="p-5 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex gap-5">
+                <div class="flex flex-col items-center gap-1 font-mono text-mono-sm tabular-nums">
+                  <span class="material-symbols-outlined text-title-lg text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">keyboard_arrow_up</span>
+                  <span class="font-bold text-title-lg">42</span>
+                  <span class="text-light-on-surface-variant dark:text-dark-on-surface-variant">votes</span>
+                </div>
+                <div class="flex-1 flex flex-col gap-3">
+                  <h4 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Evaluating the Gaussian Integral using polar coordinates</h4>
+                  <div class="p-4 rounded-sm bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline dark:border-dark-outline font-mono text-body-lg text-center tracking-wide">
+                    ∫<sub>−∞</sub><sup>∞</sup> e<sup>−x²</sup> dx = √π
+                  </div>
+                  <div class="flex items-center justify-between font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span>#integration #multivariable</span>
+                    <span>Translated: EN · HI · TA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 — TRACELAB (Interactive Algorithm Visualizer Workbench) -->
+          <article class="grid grid-cols-12 gap-10 items-center">
+            <!-- Interactive Code-Editor Workbench Preview (7 cols) -->
+            <div class="col-span-7 rounded-md bg-dark-surface text-dark-on-surface border border-dark-outline p-6 flex flex-col gap-5">
+              <div class="flex items-center justify-between border-b border-dark-outline pb-3">
+                <div class="flex items-center gap-3">
+                  <span class="font-mono text-mono-sm text-accent-lime font-semibold">TRACELAB // EXECUTION WORKBENCH</span>
+                  <span class="px-2 py-0.5 rounded-sm bg-dark-surface-container-high font-mono text-mono-sm text-dark-on-surface-variant">Bubble Sort</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button id="tracelab-step" type="button" class="px-3 py-1 rounded-sm bg-accent-lime text-on-accent-lime font-mono text-mono-sm font-semibold hover:opacity-90">Step</button>
+                  <button id="tracelab-reset" type="button" class="px-3 py-1 rounded-sm border border-dark-outline text-dark-on-surface font-mono text-mono-sm hover:bg-dark-surface-container-high">Reset</button>
+                </div>
+              </div>
+
+              <!-- Algorithm Bars -->
+              <div id="tracelab-bars" class="h-44 p-4 rounded-sm bg-dark-surface-container border border-dark-outline flex items-end justify-center gap-3">
+                <div class="w-10 bg-accent-cobalt rounded-t-sm flex items-end justify-center pb-2 font-mono text-mono-sm text-on-accent-cobalt" style="height: 68%">68</div>
+                <div class="w-10 bg-accent-lime rounded-t-sm flex items-end justify-center pb-2 font-mono text-mono-sm text-on-accent-lime font-bold" style="height: 42%">42</div>
+                <div class="w-10 bg-accent-terracotta rounded-t-sm flex items-end justify-center pb-2 font-mono text-mono-sm text-on-accent-terracotta font-bold" style="height: 88%">88</div>
+                <div class="w-10 bg-accent-cobalt rounded-t-sm flex items-end justify-center pb-2 font-mono text-mono-sm text-on-accent-cobalt" style="height: 30%">30</div>
+                <div class="w-10 bg-accent-cobalt rounded-t-sm flex items-end justify-center pb-2 font-mono text-mono-sm text-on-accent-cobalt" style="height: 55%">55</div>
+                <div class="w-10 bg-accent-cobalt rounded-t-sm flex items-end justify-center pb-2 font-mono text-mono-sm text-on-accent-cobalt" style="height: 76%">76</div>
+              </div>
+
+              <!-- Live Variable Tracking + Code View -->
+              <div class="grid grid-cols-12 gap-4 font-mono text-mono-sm">
+                <div class="col-span-5 p-3 rounded-sm bg-dark-surface-container border border-dark-outline flex flex-col gap-2 tabular-nums">
+                  <span class="text-dark-on-surface-variant">VARIABLE TRACKER</span>
+                  <div class="flex justify-between"><span>pass (i):</span><span id="tl-i" class="text-accent-lime">0</span></div>
+                  <div class="flex justify-between"><span>index (j):</span><span id="tl-j" class="text-accent-lime">1</span></div>
+                  <div class="flex justify-between"><span>swaps:</span><span id="tl-swaps" class="text-accent-terracotta">2</span></div>
+                </div>
+                <div class="col-span-7 p-3 rounded-sm bg-dark-surface-container border border-dark-outline">
+                  <div class="flex items-center justify-between text-dark-on-surface-variant mb-1.5">
+                    <span>LIVE CODE</span>
+                    <span>Java · C++ · Python</span>
+                  </div>
+                  <pre class="text-dark-on-surface overflow-x-auto"><code>if (arr[j] &gt; arr[j + 1]) {
+  swap(arr, j, j + 1);
+}</code></pre>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Details (5 cols) -->
+            <div class="col-span-5 flex flex-col gap-5">
+              <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">PROJECT 03 · PERSONAL PROJECT</span>
+              <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+                TraceLab — Interactive Algorithm Visualizer
+              </h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                An interactive learning platform that demonstrates how sorting and searching algorithms execute internally through step-by-step visualizations.
+              </p>
+              <ul class="grid grid-cols-2 gap-x-4 gap-y-1.5 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface list-disc list-inside">
+                <li>Bubble, Selection &amp; Insertion Sort</li>
+                <li>Merge Sort &amp; Quick Sort</li>
+                <li>Linear &amp; Binary Search</li>
+                <li>Variable tracking &amp; live code</li>
+                <li>Java, C++ &amp; Python views</li>
+                <li>Play, pause, reset &amp; custom arrays</li>
+              </ul>
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">React 19</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">TypeScript</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">Vite</span>
+                <span class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-mono text-mono-sm">Motion</span>
+              </div>
+              <div>
+                <a href="https://github.com/harishV2005/Learn_algorithm" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-light-on-surface dark:bg-dark-on-surface text-light-surface dark:text-dark-surface hover:bg-accent-lime hover:text-on-accent-lime transition-colors duration-state-change font-mono text-label-lg uppercase">
+                  <span>View Repository</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 05 / MILESTONES (ACHIEVEMENTS) -->
+      <section class="max-w-7xl mx-auto px-8 py-24 border-b border-light-outline dark:border-dark-outline">
+        <div class="flex flex-col gap-4 mb-12">
+          <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">05 / MILESTONES</span>
+          <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+            Consistency is part of the process.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-12 gap-6 items-stretch">
+          <!-- Visual Highlight: 500+ LeetCode -->
+          <div class="col-span-5 p-8 rounded-md bg-accent-lime text-on-accent-lime border border-light-on-surface flex flex-col justify-between gap-6">
+            <span class="font-mono text-mono-sm uppercase font-semibold" data-design-text-token="mono-sm">ACHIEVEMENT 01 // ALGORITHMIC PRACTICE</span>
+            <div>
+              <div class="font-display text-display-xl tabular-nums" data-design-text-token="display-xl">500+</div>
+              <h3 class="font-headline text-headline-md mt-2" data-design-text-token="headline-md">LeetCode Problems Solved</h3>
+            </div>
+            <p class="font-body text-body-md" data-design-text-token="body-md">
+              Sustained problem-solving discipline across arrays, trees, graphs, and dynamic programming.
+            </p>
+          </div>
+
+          <!-- Achievements 02-05 -->
+          <div class="col-span-7 grid grid-cols-2 gap-6">
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col justify-between gap-4">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">02 / CONSISTENCY</span>
+              <h3 class="font-headline text-body-md font-semibold text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">LeetCode 100-Day Badge</h3>
+            </div>
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col justify-between gap-4">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">03 / ATHLETICS</span>
+              <h3 class="font-headline text-body-md font-semibold text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Gold Medal — National-Level Karate Championship</h3>
+            </div>
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col justify-between gap-4">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">04 / CLOUD</span>
+              <h3 class="font-headline text-body-md font-semibold text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">AWS Cloud Practitioner Essentials</h3>
+            </div>
+            <div class="p-6 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col justify-between gap-4">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">05 / CORE JAVA</span>
+              <h3 class="font-headline text-body-md font-semibold text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Programming in Java — NPTEL</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 / EDUCATION & CERTIFICATIONS -->
+      <section class="max-w-7xl mx-auto px-8 py-24 border-b border-light-outline dark:border-dark-outline">
+        <div class="grid grid-cols-12 gap-12">
+          <div class="col-span-6 flex flex-col gap-6">
+            <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">06 / EDUCATION</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Academic Foundation</h2>
+
+            <div class="flex flex-col gap-6 border-l-2 border-light-on-surface dark:border-dark-on-surface pl-6">
+              <div class="flex flex-col gap-1">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2023–2027</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">V.S.B Engineering College, Karur</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">B.Tech — Information Technology</p>
+                <p class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums mt-1" data-design-text-token="mono-sm">CGPA: 8.07 through 6th semester</p>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2022–2023</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Bharathiyar Matriculation Higher Secondary School</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Mathematics and Computer Science</p>
+                <p class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums mt-1" data-design-text-token="mono-sm">76.6%</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-6 flex flex-col gap-6">
+            <span class="font-mono text-mono-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">CREDENTIALS</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Certifications</h2>
+            <div class="flex flex-col divide-y divide-light-outline dark:divide-dark-outline border-y border-light-outline dark:border-dark-outline">
+              <div class="py-4 flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Programming in Java — NPTEL</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">NPTEL</span>
+              </div>
+              <div class="py-4 flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">AWS Cloud Practitioner Essentials</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">AWS</span>
+              </div>
+              <div class="py-4 flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Software Engineering and Agile Software Development</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">AGILE</span>
+              </div>
+              <div class="py-4 flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Generative AI Fluency</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">GEN AI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 / GET IN TOUCH (CONTACT) -->
+      <section id="contact" class="bg-light-on-surface dark:bg-dark-surface-container-high text-light-surface dark:text-dark-on-surface py-24">
+        <div class="max-w-7xl mx-auto px-8 flex flex-col gap-10">
+          <div class="flex flex-col gap-4">
+            <span class="font-mono text-mono-sm uppercase text-accent-lime" data-design-text-token="mono-sm">07 / GET IN TOUCH</span>
+            <h2 class="font-display text-display-lg text-light-surface dark:text-dark-on-surface max-w-3xl text-balance" data-design-text-token="display-lg">
+              Have an interesting problem? Let&#39;s build something.
+            </h2>
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-2xl" data-design-text-token="body-lg">
+              I&#39;m always interested in learning, collaborating and exploring opportunities to build useful software.
+            </p>
+          </div>
+
+          <a href="mailto:harishvenkatachalam21@gmail.com" class="font-headline text-headline-lg text-accent-lime hover:underline underline-offset-8 break-all" data-design-text-token="headline-lg">
+            harishvenkatachalam21@gmail.com
+          </a>
+
+          <div class="flex flex-wrap items-center justify-between gap-6 pt-6 border-t border-dark-outline">
+            <div class="flex flex-wrap items-center gap-6 font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">
+              <span>Phone: +91 9025048901</span>
+              <span>GitHub: github.com/harishV2005</span>
+              <span>LinkedIn: [Profile URL Placeholder]</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="mailto:harishvenkatachalam21@gmail.com" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-sm bg-accent-lime text-on-accent-lime font-mono text-label-lg uppercase font-semibold hover:opacity-90 transition-opacity">
+                <span>Send an Email</span>
+              </a>
+              <a href="https://github.com/harishV2005" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-sm border border-dark-outline text-light-surface dark:text-dark-on-surface font-mono text-label-lg uppercase hover:border-accent-lime transition-colors">
+                <span>View GitHub</span>
+              </a>
+              <button id="resume-btn" type="button" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-sm border border-dark-outline text-light-surface dark:text-dark-on-surface font-mono text-label-lg uppercase hover:border-accent-lime transition-colors">
+                <span>Download Resume</span>
+              </button>
+            </div>
+          </div>
+          <p id="resume-note" class="hidden font-mono text-mono-sm text-accent-lime">Resume PDF available upon direct email request.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="bg-light-surface dark:bg-dark-surface border-t border-light-outline dark:border-dark-outline py-10">
+      <div class="max-w-7xl mx-auto px-8 flex items-center justify-between gap-6">
+        <div class="flex flex-col gap-1">
+          <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">HARISH.V</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">&#34;Designed with curiosity. Built with code.&#34;</span>
+        </div>
+
+        <div class="flex items-center gap-6 font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <a href="https://github.com/harishV2005" target="_blank" rel="noopener noreferrer" class="hover:text-light-on-surface dark:hover:text-dark-on-surface">GitHub</a>
+          <span>LinkedIn (Placeholder)</span>
+          <a href="mailto:harishvenkatachalam21@gmail.com" class="hover:text-light-on-surface dark:hover:text-dark-on-surface">Email</a>
+          <span>© 2026</span>
+          <a href="#top" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-sm border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+            <span>Top</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_upward</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.getElementById('theme-toggle');
+      try {
+        if (localStorage.getItem('theme') === 'dark') root.classList.add('dark');
+      } catch (e) {}
+
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          const isDark = root.classList.toggle('dark');
+          try { localStorage.setItem('theme', isDark ? 'dark' : 'light'); } catch (e) {}
+        });
+      }
+
+      // TraceLab interactive step demo
+      const initialVals = [68, 42, 88, 30, 55, 76];
+      let arr = initialVals.slice();
+      let i = 0, j = 0, swaps = 0;
+      const barsEl = document.getElementById('tracelab-bars');
+      const iEl = document.getElementById('tl-i');
+      const jEl = document.getElementById('tl-j');
+      const swapsEl = document.getElementById('tl-swaps');
+
+      function renderBars() {
+        if (!barsEl) return;
+        barsEl.innerHTML = arr.map(function (v, idx) {
+          const active = idx === j || idx === j + 1;
+          const cls = active
+            ? 'w-10 bg-accent-lime rounded-t-sm flex items-end justify-center pb-2 font-mono text-mono-sm text-on-accent-lime font-bold'
+            : 'w-10 bg-accent-cobalt rounded-t-sm flex items-end justify-center pb-2 font-mono text-mono-sm text-on-accent-cobalt';
+          return '<div class="' + cls + '" style="height:' + v + '%">' + v + '</div>';
+        }).join('');
+        if (iEl) iEl.textContent = String(i);
+        if (jEl) jEl.textContent = String(j);
+        if (swapsEl) swapsEl.textContent = String(swaps);
+      }
+
+      const stepBtn = document.getElementById('tracelab-step');
+      const resetBtn = document.getElementById('tracelab-reset');
+      if (stepBtn) {
+        stepBtn.addEventListener('click', function () {
+          if (i < arr.length - 1) {
+            if (arr[j] > arr[j + 1]) {
+              const tmp = arr[j]; arr[j] = arr[j + 1]; arr[j + 1] = tmp; swaps++;
+            }
+            j++;
+            if (j >= arr.length - 1 - i) { j = 0; i++; }
+            renderBars();
+          }
+        });
+      }
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          arr = initialVals.slice(); i = 0; j = 0; swaps = 0; renderBars();
+        });
+      }
+
+      const resumeBtn = document.getElementById('resume-btn');
+      const resumeNote = document.getElementById('resume-note');
+      if (resumeBtn && resumeNote) {
+        resumeBtn.addEventListener('click', function () {
+          resumeNote.classList.toggle('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

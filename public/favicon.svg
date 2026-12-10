@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Harish V monogram">
+  <rect width="64" height="64" rx="12" fill="#191A19" />
+  <rect x="6" y="6" width="52" height="52" rx="8" fill="none" stroke="#FF4D5A" stroke-width="2" />
+  <text
+    x="32"
+    y="41"
+    text-anchor="middle"
+    font-family="Space Grotesk, system-ui, -apple-system, sans-serif"
+    font-weight="700"
+    font-size="26"
+    letter-spacing="-1"
+    fill="#F3F0E9"
+  >
+    HV
+  </text>
+</svg>

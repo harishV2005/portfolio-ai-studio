@@ -1,0 +1,5 @@
+# TODO: Replace https://harish-v.dev with your deployed portfolio domain
+User-agent: *
+Allow: /
+
+Sitemap: https://harish-v.dev/sitemap.xml
