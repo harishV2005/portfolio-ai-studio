@@ -151,12 +151,34 @@
 :root {
   color-scheme: light;
   --header-h: 66px;
+  --section-y: clamp(3rem, 2rem + 3.5vw, 5rem);
+  --section-head-gap: clamp(1.75rem, 1.25rem + 1.5vw, 3rem);
+}
+
+@media (max-width: 640px) {
+  :root {
+    --section-y: 3rem;
+    --section-head-gap: 1.75rem;
+  }
 }
 
 @media (min-width: 1024px) {
   :root {
     --header-h: 74px;
   }
+}
+
+@utility section-y {
+  padding-block: var(--section-y);
+}
+
+@utility section-y-projects {
+  padding-top: clamp(2.5rem, 2rem + 2vw, 3.5rem);
+  padding-bottom: var(--section-y);
+}
+
+@utility section-head-gap {
+  margin-bottom: var(--section-head-gap);
 }
 
 .dark {

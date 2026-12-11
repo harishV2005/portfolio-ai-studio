@@ -179,7 +179,11 @@ export function Header({
           </a>
 
           <a
-            href="mailto:harishvenkatachalam21@gmail.com"
+            href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              handleLinkClick('portfolio', 'contact');
+            }}
             className="px-3.5 xl:px-4 py-2 rounded-sm bg-light-on-surface dark:bg-dark-on-surface text-light-surface dark:text-dark-surface hover:bg-accent hover:text-on-accent transition-colors duration-state-change text-body-sm font-medium whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-strong"
           >
             Get in Touch
@@ -298,8 +302,11 @@ export function Header({
                 <span>Download Resume</span>
               </a>
               <a
-                href="mailto:harishvenkatachalam21@gmail.com"
-                onClick={() => setMobileMenuOpen(false)}
+                href="#contact"
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleLinkClick('portfolio', 'contact');
+                }}
                 className="flex-1 inline-flex items-center justify-center py-2.5 px-4 rounded-sm bg-light-on-surface dark:bg-dark-on-surface text-light-surface dark:text-dark-surface hover:bg-accent hover:text-on-accent transition-colors duration-state-change text-body-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-strong"
               >
                 Get in Touch

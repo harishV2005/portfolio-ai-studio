@@ -61,7 +61,11 @@ export function Footer({ onNavigateView }: FooterProps) {
             Explore Archive
           </button>
           <a
-            href="mailto:harishvenkatachalam21@gmail.com"
+            href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigateView('portfolio', 'contact');
+            }}
             className="hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-strong rounded-xs"
           >
             Email
@@ -121,7 +125,11 @@ export function Footer({ onNavigateView }: FooterProps) {
             LinkedIn
           </a>
           <a
-            href="mailto:harishvenkatachalam21@gmail.com"
+            href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigateView('portfolio', 'contact');
+            }}
             className="hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-strong rounded-xs"
           >
             Email

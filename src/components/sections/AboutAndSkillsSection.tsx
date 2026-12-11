@@ -14,8 +14,8 @@ export function AboutSection() {
       id="about"
       className="border-b border-light-outline dark:border-dark-outline"
     >
-      <div className="w-full max-w-[1680px] mx-auto px-6 md:px-12 lg:px-16 xl:px-24 2xl:px-28 py-16 md:py-24">
-      <div className="flex flex-col gap-3 mb-10 md:mb-12">
+      <div className="w-full max-w-[1680px] mx-auto px-6 md:px-12 lg:px-16 xl:px-24 2xl:px-28 section-y">
+      <div className="flex flex-col gap-3 section-head-gap">
         <span className="font-mono text-mono-sm text-accent-strong dark:text-accent">
           About
         </span>
@@ -79,8 +79,8 @@ export function SkillsSection() {
       id="skills"
       className="bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline dark:border-dark-outline"
     >
-      <div className="w-full max-w-[1680px] mx-auto px-6 md:px-12 lg:px-16 xl:px-24 2xl:px-28 py-16 md:py-24">
-        <div className="flex flex-col gap-3 mb-10 md:mb-14">
+      <div className="w-full max-w-[1680px] mx-auto px-6 md:px-12 lg:px-16 xl:px-24 2xl:px-28 section-y">
+        <div className="flex flex-col gap-3 section-head-gap">
           <span className="font-mono text-mono-sm text-accent-strong dark:text-accent">
             Tech Stack
           </span>

@@ -133,8 +133,8 @@ export function ProjectsSection({ onNavigateView }: ProjectsSectionProps) {
       id="projects"
       className="border-b border-light-outline dark:border-dark-outline"
     >
-      <div className="w-full max-w-[1680px] mx-auto px-6 md:px-12 lg:px-16 xl:px-24 2xl:px-28 py-16 md:py-24">
-      <div className="flex flex-wrap items-end justify-between gap-4 mb-12 md:mb-16">
+      <div className="w-full max-w-[1680px] mx-auto px-6 md:px-12 lg:px-16 xl:px-24 2xl:px-28 section-y-projects">
+      <div className="flex flex-wrap items-end justify-between gap-4 section-head-gap">
         <div className="flex flex-col gap-3">
           <span className="font-mono text-mono-sm text-accent-strong dark:text-accent">
             Selected Work
@@ -154,7 +154,7 @@ export function ProjectsSection({ onNavigateView }: ProjectsSectionProps) {
         </button>
       </div>
 
-      <div className="flex flex-col gap-16 md:gap-24">
+      <div className="flex flex-col gap-14 md:gap-20">
         {featuredWorks.map((work, idx) => (
           <FeaturedProjectRow
             key={work.id}
@@ -169,7 +169,7 @@ export function ProjectsSection({ onNavigateView }: ProjectsSectionProps) {
       <div
         ref={archiveBannerReveal.ref}
         data-revealed={archiveBannerReveal.isRevealed ? 'true' : 'false'}
-        className="reveal-item reveal-delay-1 mt-14 pt-8 border-t border-light-outline dark:border-dark-outline flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+        className="reveal-item reveal-delay-1 mt-12 md:mt-14 pt-8 border-t border-light-outline dark:border-dark-outline flex flex-col sm:flex-row sm:items-center justify-between gap-4"
       >
         <p className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
           Plus {nonFeaturedWorks.length} additional works —{' '}
@@ -233,7 +233,7 @@ export function MilestonesAndEducationSection() {
 
   return (
     <section className="bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline dark:border-dark-outline">
-      <div className="w-full max-w-[1680px] mx-auto px-6 md:px-12 lg:px-16 xl:px-24 2xl:px-28 py-16 md:py-24 flex flex-col gap-14 md:gap-16">
+      <div className="w-full max-w-[1680px] mx-auto px-6 md:px-12 lg:px-16 xl:px-24 2xl:px-28 section-y flex flex-col gap-12 md:gap-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
           {/* Left: Milestones & Recognition */}
           <div className="lg:col-span-6 flex flex-col gap-6">

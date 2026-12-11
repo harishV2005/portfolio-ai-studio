@@ -1,16 +1,21 @@
 import { useState } from 'react';
-import { Check, Copy, Download } from 'lucide-react';
+import { Check, Copy, Download, Mail } from 'lucide-react';
 import { RESUME_URL } from '../../data/portfolio';
+import { copyTextToClipboard } from '../../utils/clipboard';
+import { EmailComposerModal } from '../EmailComposerModal';
+
+const EMAIL_ADDRESS = 'harishvenkatachalam21@gmail.com';
 
 export function ContactSection() {
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'error'>('idle');
+  const [isComposerOpen, setIsComposerOpen] = useState(false);
 
   const handleCopyEmail = async () => {
-    try {
-      await navigator.clipboard.writeText('harishvenkatachalam21@gmail.com');
+    const ok = await copyTextToClipboard(EMAIL_ADDRESS);
+    if (ok) {
       setCopyState('copied');
       window.setTimeout(() => setCopyState('idle'), 2500);
-    } catch {
+    } else {
       setCopyState('error');
       window.setTimeout(() => setCopyState('idle'), 4000);
     }
@@ -45,12 +50,13 @@ export function ContactSection() {
         </div>
 
         <div className="flex flex-wrap items-center gap-4">
-          <a
-            href="mailto:harishvenkatachalam21@gmail.com"
-            className="font-mono md:font-headline text-body-md md:text-headline-lg text-accent underline md:no-underline md:hover:underline underline-offset-8 break-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-xs"
+          <button
+            type="button"
+            onClick={() => setIsComposerOpen(true)}
+            className="font-mono md:font-headline text-body-md md:text-headline-lg text-accent underline md:no-underline md:hover:underline underline-offset-8 break-all text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-xs"
           >
-            harishvenkatachalam21@gmail.com
-          </a>
+            {EMAIL_ADDRESS}
+          </button>
           <button
             type="button"
             onClick={handleCopyEmail}
@@ -111,12 +117,14 @@ export function ContactSection() {
           </div>
 
           <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 md:gap-4">
-            <a
-              href="mailto:harishvenkatachalam21@gmail.com"
-              className="min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-3 md:py-3.5 rounded-sm bg-accent text-on-accent font-mono text-label-lg uppercase font-semibold hover:opacity-90 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-10px_rgba(255,77,90,0.45)] motion-reduce:hover:translate-y-0 text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            <button
+              type="button"
+              onClick={() => setIsComposerOpen(true)}
+              className="min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-3 md:py-3.5 rounded-sm bg-accent text-on-accent font-mono text-label-lg uppercase font-semibold hover:opacity-90 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-10px_rgba(255,77,90,0.45)] motion-reduce:hover:translate-y-0 text-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
+              <Mail className="w-4 h-4" aria-hidden="true" />
               <span>Send an Email</span>
-            </a>
+            </button>
             <a
               href={RESUME_URL}
               download="Harish_V_Resume.pdf"
@@ -128,6 +136,12 @@ export function ContactSection() {
           </div>
         </div>
       </div>
+
+      <EmailComposerModal
+        isOpen={isComposerOpen}
+        onClose={() => setIsComposerOpen(false)}
+        recipientEmail={EMAIL_ADDRESS}
+      />
     </section>
   );
 }

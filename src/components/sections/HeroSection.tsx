@@ -306,7 +306,11 @@ export function HeroSection({ onNavigateView }: HeroSectionProps) {
             <p className="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
               Open to software development internships &amp; graduate engineering roles ·{' '}
               <a
-                href="mailto:harishvenkatachalam21@gmail.com"
+                href="#contact"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigateView('portfolio', 'contact');
+                }}
                 className="underline underline-offset-4 text-light-on-surface dark:text-dark-on-surface hover:text-accent-strong dark:hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-strong rounded-xs"
               >
                 harishvenkatachalam21@gmail.com
