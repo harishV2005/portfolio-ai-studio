@@ -204,6 +204,39 @@ export const ARCHIVE_WORKS: ArchiveWork[] = [
   },
 ];
 
+const EXPLORE_ONLY_WORKS: ArchiveWork[] = [
+  {
+    id: 'screensaga',
+    title: 'ScreenSaga',
+    subtitle: 'ScreenSaga',
+    featured: false,
+    kicker: 'PERSONAL PROJECT · 2026',
+    badge: 'Movie Discovery',
+    badgeTone: 'accent-strong',
+    description:
+      'A movie franchise discovery and watch-order platform that helps users explore popular cinematic universes, discover movies, and understand their chronological or recommended viewing order.',
+    categories: ['web'],
+    year: 2026,
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
+    repoUrl: 'https://github.com/harishV2005/screensaga',
+    liveUrl: 'https://screensaga.ai.studio/',
+    footerMeta: 'Chronological & Recommended',
+    searchKeywords:
+      'screensaga movie franchise discovery watch order cinematic universes chronological recommended viewing order react typescript tailwind vite',
+    cardVariant: 'wide',
+    highlights: [
+      'Explore popular cinematic universes and movie franchises',
+      'Compare chronological and recommended viewing orders',
+      'Discover movies across connected franchise timelines',
+      'Responsive experience across desktop, tablet, and mobile',
+    ],
+    architectureSummary:
+      'Built as an interactive web platform for browsing movie franchises, discovering titles across cinematic universes, and navigating chronological or recommended watch orders.',
+  },
+];
+
+export const EXPLORE_WORKS: ArchiveWork[] = [...ARCHIVE_WORKS, ...EXPLORE_ONLY_WORKS];
+
 export const EXPERIENCES: ExperienceItem[] = [
   {
     id: 'infosys',

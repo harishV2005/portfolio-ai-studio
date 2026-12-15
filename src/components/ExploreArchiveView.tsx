@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Search, SearchX } from 'lucide-react';
-import { ARCHIVE_WORKS, type ArchiveCategory, type ArchiveWork } from '../data/portfolio';
+import { EXPLORE_WORKS, type ArchiveCategory, type ArchiveWork } from '../data/portfolio';
 import { getStaggerDelayClass, useRevealInView } from '../hooks/useRevealInView';
 import { ProjectCard } from './ProjectCard';
 import { ProjectDetailModal } from './ProjectDetailModal';
@@ -102,8 +102,8 @@ export function ExploreArchiveView() {
       const category = opt.id;
       const count =
         category === 'all'
-          ? ARCHIVE_WORKS.length
-          : ARCHIVE_WORKS.filter((work) => work.categories.includes(category)).length;
+          ? EXPLORE_WORKS.length
+          : EXPLORE_WORKS.filter((work) => work.categories.includes(category)).length;
       return {
         id: opt.id,
         desktopLabel: `${opt.desktopLabel} (${count})`,
@@ -114,7 +114,7 @@ export function ExploreArchiveView() {
 
   const filteredWorks = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    const matches = ARCHIVE_WORKS.map((work, index) => ({ work, index })).filter(({ work }) => {
+    const matches = EXPLORE_WORKS.map((work, index) => ({ work, index })).filter(({ work }) => {
       const matchCat = activeFilter === 'all' || work.categories.includes(activeFilter);
       const haystack = `${work.title} ${work.kicker} ${work.stack.join(' ')} ${work.searchKeywords}`.toLowerCase();
       const matchQuery = !q || haystack.includes(q);
@@ -236,7 +236,7 @@ export function ExploreArchiveView() {
               aria-live="polite"
               className="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums"
             >
-              Showing {filteredWorks.length} of {ARCHIVE_WORKS.length} works
+              Showing {filteredWorks.length} of {EXPLORE_WORKS.length} works
             </span>
           </div>
         </div>
